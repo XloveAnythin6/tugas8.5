@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "629417828982",
+    "project_id": "mws-2-4608c",
+    "storage_bucket": "mws-2-4608c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629417828982:android:17b60ee720d485fee13557",
+        "android_client_info": {
+          "package_name": "com.example.portal_berita"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZTLPJIqfT1IJnJ6mC18hEvyAedwIqYok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629417828982:android:042eff4f94c0ac87e13557",
+        "android_client_info": {
+          "package_name": "com.example.tugasbenar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZTLPJIqfT1IJnJ6mC18hEvyAedwIqYok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629417828982:android:8564a4d55e02fa5ee13557",
+        "android_client_info": {
+          "package_name": "com.example.tugasmulu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZTLPJIqfT1IJnJ6mC18hEvyAedwIqYok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
